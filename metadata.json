@@ -1,0 +1,7 @@
+{
+  "name": "RunText - Text to GPX Generator",
+  "description": "Generate running routes that spell out text on GPS maps. Perfect for Strava art.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
